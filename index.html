@@ -1,0 +1,1829 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TSI Buyer's Guide — The Service Industry</title>
+<meta name="description" content="The restaurant, hospitality and tourism industry's most trusted vendor directory. Find vetted suppliers, compare services, and earn by referring great companies.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root {
+  --ink: #1a1815;
+  --paper: #f8f5ef;
+  --cream: #f0ead8;
+  --rust: #b94c2a;
+  --rust-light: #f5e8e3;
+  --gold: #c9973a;
+  --gold-light: #fdf4e3;
+  --sage: #3d5a47;
+  --sage-light: #e8efe9;
+  --border: rgba(26,24,21,0.12);
+  --border-strong: rgba(26,24,21,0.25);
+  --shadow: 0 2px 20px rgba(26,24,21,0.08);
+  --shadow-md: 0 8px 40px rgba(26,24,21,0.12);
+  --r: 6px;
+  --font-display: 'Playfair Display', Georgia, serif;
+  --font-body: 'DM Sans', system-ui, sans-serif;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: var(--font-body);
+  background: var(--paper);
+  color: var(--ink);
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+/* ── NAV ── */
+nav {
+  background: var(--ink);
+  padding: 0 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 60px;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.nav-brand {
+  font-family: var(--font-display);
+  color: #fff;
+  font-size: 1.1rem;
+  text-decoration: none;
+  letter-spacing: 0.01em;
+}
+
+.nav-brand span { color: var(--gold); }
+
+.nav-actions { display: flex; gap: 10px; align-items: center; }
+
+.nav-link {
+  color: rgba(255,255,255,0.7);
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 400;
+  transition: color .2s;
+}
+.nav-link:hover { color: #fff; }
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 9px 20px;
+  border-radius: var(--r);
+  font-family: var(--font-body);
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  border: none;
+  text-decoration: none;
+  transition: all .2s;
+}
+
+.btn-primary {
+  background: var(--rust);
+  color: #fff;
+}
+.btn-primary:hover { background: #a03d20; }
+
+.btn-secondary {
+  background: transparent;
+  color: #fff;
+  border: 1px solid rgba(255,255,255,0.3);
+}
+.btn-secondary:hover { border-color: rgba(255,255,255,0.7); }
+
+.btn-outline {
+  background: transparent;
+  color: var(--ink);
+  border: 1.5px solid var(--border-strong);
+}
+.btn-outline:hover { background: var(--cream); }
+
+.btn-gold {
+  background: var(--gold);
+  color: #fff;
+}
+.btn-gold:hover { background: #b5832e; }
+
+.btn-sage {
+  background: var(--sage);
+  color: #fff;
+}
+.btn-sage:hover { background: #2e4335; }
+
+.btn-lg { padding: 13px 28px; font-size: 15px; }
+
+/* ── HERO ── */
+.hero {
+  background: var(--ink);
+  padding: 5rem 2rem 4rem;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.hero::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(ellipse at 30% 50%, rgba(201,151,58,0.12) 0%, transparent 60%),
+              radial-gradient(ellipse at 70% 30%, rgba(185,76,42,0.1) 0%, transparent 50%);
+  pointer-events: none;
+}
+
+.hero-eyebrow {
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-bottom: 1.25rem;
+}
+
+.hero h1 {
+  font-family: var(--font-display);
+  font-size: clamp(2.2rem, 5vw, 3.8rem);
+  font-weight: 900;
+  color: #fff;
+  line-height: 1.1;
+  max-width: 700px;
+  margin: 0 auto 1.25rem;
+}
+
+.hero h1 em {
+  font-style: normal;
+  color: var(--gold);
+}
+
+.hero-sub {
+  font-size: 1.1rem;
+  color: rgba(255,255,255,0.65);
+  max-width: 560px;
+  margin: 0 auto 2.5rem;
+  font-weight: 300;
+  line-height: 1.7;
+}
+
+.hero-actions {
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-bottom: 3rem;
+}
+
+.hero-stats {
+  display: flex;
+  gap: 3rem;
+  justify-content: center;
+  flex-wrap: wrap;
+  padding-top: 2.5rem;
+  border-top: 1px solid rgba(255,255,255,0.1);
+}
+
+.stat-item { text-align: center; }
+.stat-num {
+  font-family: var(--font-display);
+  font-size: 2rem;
+  font-weight: 700;
+  color: #fff;
+  display: block;
+}
+.stat-label {
+  font-size: 12px;
+  color: rgba(255,255,255,0.5);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+/* ── REFERRAL BANNER ── */
+.referral-banner {
+  background: var(--gold-light);
+  border-bottom: 1px solid rgba(201,151,58,0.25);
+  padding: 14px 2rem;
+  text-align: center;
+}
+
+.referral-banner p {
+  font-size: 14px;
+  color: var(--ink);
+}
+
+.referral-banner strong { font-weight: 500; }
+.referral-banner a { color: var(--rust); font-weight: 500; text-decoration: none; }
+.referral-banner a:hover { text-decoration: underline; }
+
+/* ── SEARCH BAR ── */
+.search-wrap {
+  padding: 2rem;
+  background: var(--cream);
+  border-bottom: 1px solid var(--border);
+}
+
+.search-inner {
+  max-width: 860px;
+  margin: 0 auto;
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.search-box {
+  flex: 1;
+  min-width: 240px;
+  display: flex;
+  align-items: center;
+  background: #fff;
+  border: 1.5px solid var(--border-strong);
+  border-radius: var(--r);
+  padding: 0 16px;
+  gap: 10px;
+}
+
+.search-box svg { opacity: 0.35; flex-shrink: 0; }
+
+.search-box input {
+  flex: 1;
+  border: none;
+  outline: none;
+  font-family: var(--font-body);
+  font-size: 15px;
+  color: var(--ink);
+  background: transparent;
+  padding: 13px 0;
+}
+
+.search-box input::placeholder { color: rgba(26,24,21,0.35); }
+
+.filter-select {
+  padding: 13px 16px;
+  border: 1.5px solid var(--border-strong);
+  border-radius: var(--r);
+  font-family: var(--font-body);
+  font-size: 14px;
+  color: var(--ink);
+  background: #fff;
+  cursor: pointer;
+  outline: none;
+  min-width: 180px;
+}
+
+/* ── MAIN LAYOUT ── */
+.main-wrap {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem;
+  display: grid;
+  grid-template-columns: 240px 1fr;
+  gap: 2rem;
+  align-items: start;
+}
+
+/* ── SIDEBAR ── */
+.sidebar {
+  position: sticky;
+  top: 76px;
+}
+
+.sidebar-section {
+  margin-bottom: 1.5rem;
+}
+
+.sidebar-title {
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: rgba(26,24,21,0.45);
+  margin-bottom: 10px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid var(--border);
+}
+
+.category-list { list-style: none; }
+
+.category-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 7px 10px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 14px;
+  color: var(--ink);
+  transition: background .15s;
+  user-select: none;
+}
+
+.category-item:hover, .category-item.active {
+  background: var(--cream);
+}
+
+.category-item.active {
+  font-weight: 500;
+  color: var(--rust);
+}
+
+.cat-count {
+  font-size: 12px;
+  color: rgba(26,24,21,0.35);
+  background: var(--cream);
+  padding: 1px 7px;
+  border-radius: 20px;
+}
+
+.earn-card {
+  background: var(--ink);
+  border-radius: 8px;
+  padding: 1.25rem;
+  color: #fff;
+  margin-bottom: 1.5rem;
+}
+
+.earn-card h3 {
+  font-family: var(--font-display);
+  font-size: 1.1rem;
+  margin-bottom: 8px;
+  line-height: 1.3;
+}
+
+.earn-card p {
+  font-size: 13px;
+  color: rgba(255,255,255,0.65);
+  margin-bottom: 1rem;
+  line-height: 1.5;
+}
+
+.earn-tiers { margin-bottom: 1rem; }
+
+.earn-tier {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 7px 0;
+  border-bottom: 1px solid rgba(255,255,255,0.08);
+  font-size: 13px;
+}
+
+.earn-tier:last-child { border-bottom: none; }
+.earn-tier-label { color: rgba(255,255,255,0.65); }
+.earn-tier-val { color: var(--gold); font-weight: 500; }
+
+.your-link-wrap {
+  background: rgba(255,255,255,0.07);
+  border-radius: 5px;
+  padding: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-top: 10px;
+}
+
+.your-link-url {
+  font-size: 12px;
+  color: rgba(255,255,255,0.5);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  flex: 1;
+}
+
+.copy-btn {
+  font-size: 12px;
+  padding: 5px 10px;
+  border-radius: 4px;
+  background: var(--gold);
+  color: #fff;
+  border: none;
+  cursor: pointer;
+  font-weight: 500;
+  white-space: nowrap;
+  transition: background .15s;
+}
+.copy-btn:hover { background: #b5832e; }
+
+/* ── LISTINGS ── */
+.listings-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 1.25rem;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.listings-count {
+  font-size: 14px;
+  color: rgba(26,24,21,0.5);
+}
+
+.sort-select {
+  padding: 8px 14px;
+  border: 1.5px solid var(--border);
+  border-radius: var(--r);
+  font-family: var(--font-body);
+  font-size: 13px;
+  color: var(--ink);
+  background: #fff;
+  cursor: pointer;
+  outline: none;
+}
+
+.listings-grid {
+  display: grid;
+  gap: 16px;
+}
+
+/* ── VENDOR CARD ── */
+.vendor-card {
+  background: #fff;
+  border: 1.5px solid var(--border);
+  border-radius: 10px;
+  padding: 1.5rem;
+  display: grid;
+  grid-template-columns: 72px 1fr auto;
+  gap: 1.25rem;
+  align-items: start;
+  transition: border-color .2s, box-shadow .2s;
+}
+
+.vendor-card:hover {
+  border-color: var(--border-strong);
+  box-shadow: var(--shadow);
+}
+
+.vendor-card.featured {
+  border-color: var(--gold);
+  background: var(--gold-light);
+}
+
+.vendor-logo {
+  width: 72px;
+  height: 72px;
+  border-radius: 8px;
+  background: var(--cream);
+  border: 1px solid var(--border);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-display);
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--rust);
+  flex-shrink: 0;
+  overflow: hidden;
+}
+
+.vendor-logo img { width: 100%; height: 100%; object-fit: cover; }
+
+.vendor-body {}
+
+.vendor-badges {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+  margin-bottom: 8px;
+  align-items: center;
+}
+
+.badge {
+  font-size: 11px;
+  font-weight: 500;
+  padding: 2px 8px;
+  border-radius: 20px;
+  letter-spacing: 0.03em;
+}
+
+.badge-featured { background: var(--gold); color: #fff; }
+.badge-cat { background: var(--cream); color: rgba(26,24,21,0.6); border: 1px solid var(--border); }
+.badge-new { background: var(--sage-light); color: var(--sage); }
+.badge-verified { background: #e8f0fe; color: #1a5cbf; }
+
+.vendor-name {
+  font-family: var(--font-display);
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: var(--ink);
+  margin-bottom: 5px;
+  line-height: 1.2;
+}
+
+.vendor-desc {
+  font-size: 14px;
+  color: rgba(26,24,21,0.6);
+  line-height: 1.55;
+  margin-bottom: 10px;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.vendor-meta {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+.vendor-meta-item {
+  font-size: 12px;
+  color: rgba(26,24,21,0.45);
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.vendor-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  align-items: flex-end;
+  flex-shrink: 0;
+}
+
+.refer-link-btn {
+  font-size: 12px;
+  color: var(--rust);
+  background: var(--rust-light);
+  border: none;
+  padding: 6px 12px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-family: var(--font-body);
+  font-weight: 500;
+  transition: background .15s;
+  white-space: nowrap;
+}
+.refer-link-btn:hover { background: #f0d5cd; }
+
+/* ── FEATURED STRIP ── */
+.featured-strip {
+  background: var(--cream);
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+  padding: 2.5rem 2rem;
+  margin-bottom: 0;
+}
+
+.featured-strip-inner { max-width: 1200px; margin: 0 auto; }
+
+.section-eyebrow {
+  font-size: 11px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: rgba(26,24,21,0.4);
+  margin-bottom: 1.25rem;
+  font-weight: 500;
+}
+
+.featured-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 12px;
+}
+
+.featured-tile {
+  background: #fff;
+  border: 1.5px solid var(--border);
+  border-radius: 8px;
+  padding: 1.25rem;
+  text-align: center;
+  cursor: pointer;
+  transition: all .2s;
+  text-decoration: none;
+  color: inherit;
+}
+
+.featured-tile:hover {
+  border-color: var(--gold);
+  box-shadow: 0 4px 16px rgba(201,151,58,0.12);
+  transform: translateY(-2px);
+}
+
+.featured-tile-logo {
+  width: 52px;
+  height: 52px;
+  border-radius: 10px;
+  background: var(--cream);
+  margin: 0 auto 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-display);
+  font-weight: 700;
+  color: var(--rust);
+  font-size: 1.2rem;
+}
+
+.featured-tile-name {
+  font-weight: 500;
+  font-size: 14px;
+  margin-bottom: 4px;
+}
+
+.featured-tile-cat {
+  font-size: 12px;
+  color: rgba(26,24,21,0.45);
+}
+
+/* ── CTA SECTIONS ── */
+.cta-grid {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 3rem 2rem;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.cta-card {
+  border-radius: 12px;
+  padding: 2rem;
+}
+
+.cta-card-vendor {
+  background: var(--sage);
+  color: #fff;
+}
+
+.cta-card-member {
+  background: var(--rust);
+  color: #fff;
+}
+
+.cta-card h2 {
+  font-family: var(--font-display);
+  font-size: 1.6rem;
+  margin-bottom: 10px;
+  line-height: 1.2;
+}
+
+.cta-card p {
+  font-size: 14px;
+  opacity: 0.8;
+  margin-bottom: 1.5rem;
+  line-height: 1.6;
+}
+
+.cta-perks { list-style: none; margin-bottom: 1.5rem; }
+.cta-perk {
+  font-size: 14px;
+  padding: 4px 0;
+  opacity: 0.85;
+  display: flex;
+  gap: 8px;
+  align-items: flex-start;
+}
+.cta-perk::before { content: '✓'; font-weight: 700; flex-shrink: 0; margin-top: 1px; }
+
+/* ── HOW IT WORKS ── */
+.how-section {
+  background: var(--cream);
+  border-top: 1px solid var(--border);
+  padding: 3rem 2rem;
+}
+.how-inner { max-width: 860px; margin: 0 auto; }
+
+.how-section h2 {
+  font-family: var(--font-display);
+  font-size: 1.8rem;
+  text-align: center;
+  margin-bottom: 0.5rem;
+}
+
+.how-sub {
+  text-align: center;
+  font-size: 15px;
+  color: rgba(26,24,21,0.55);
+  margin-bottom: 2.5rem;
+}
+
+.steps-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 20px;
+}
+
+.step {
+  text-align: center;
+  padding: 1.5rem 1rem;
+  background: #fff;
+  border-radius: 10px;
+  border: 1.5px solid var(--border);
+}
+
+.step-num {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: var(--ink);
+  color: #fff;
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 1.1rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 12px;
+}
+
+.step h3 {
+  font-size: 15px;
+  font-weight: 500;
+  margin-bottom: 8px;
+}
+
+.step p {
+  font-size: 13px;
+  color: rgba(26,24,21,0.55);
+  line-height: 1.5;
+}
+
+/* ── TIERS TABLE ── */
+.tiers-section {
+  max-width: 860px;
+  margin: 0 auto;
+  padding: 3rem 2rem;
+}
+
+.tiers-section h2 {
+  font-family: var(--font-display);
+  font-size: 1.8rem;
+  text-align: center;
+  margin-bottom: 0.5rem;
+}
+
+.tiers-sub {
+  text-align: center;
+  font-size: 15px;
+  color: rgba(26,24,21,0.55);
+  margin-bottom: 2rem;
+}
+
+.tiers-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 16px;
+}
+
+.tier-card {
+  border: 1.5px solid var(--border);
+  border-radius: 10px;
+  padding: 1.5rem;
+  background: #fff;
+  position: relative;
+}
+
+.tier-card.popular {
+  border-color: var(--rust);
+}
+
+.tier-popular-badge {
+  position: absolute;
+  top: -12px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: var(--rust);
+  color: #fff;
+  font-size: 11px;
+  font-weight: 500;
+  padding: 3px 12px;
+  border-radius: 20px;
+  white-space: nowrap;
+}
+
+.tier-name {
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: rgba(26,24,21,0.4);
+  margin-bottom: 6px;
+}
+
+.tier-price {
+  font-family: var(--font-display);
+  font-size: 2rem;
+  font-weight: 700;
+  color: var(--ink);
+  margin-bottom: 4px;
+}
+
+.tier-price span {
+  font-size: 14px;
+  font-weight: 400;
+  font-family: var(--font-body);
+  color: rgba(26,24,21,0.45);
+}
+
+.tier-desc {
+  font-size: 13px;
+  color: rgba(26,24,21,0.55);
+  margin-bottom: 1rem;
+  line-height: 1.5;
+}
+
+.tier-features { list-style: none; margin-bottom: 1.25rem; }
+.tier-feature {
+  font-size: 13px;
+  padding: 4px 0;
+  display: flex;
+  gap: 8px;
+  align-items: flex-start;
+  color: rgba(26,24,21,0.75);
+}
+.tier-feature::before { content: '✓'; color: var(--sage); font-weight: 700; flex-shrink: 0; }
+
+/* ── MODAL ── */
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(26,24,21,0.6);
+  display: none;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+  padding: 1rem;
+  backdrop-filter: blur(4px);
+}
+
+.modal-overlay.open { display: flex; }
+
+.modal {
+  background: var(--paper);
+  border-radius: 12px;
+  max-width: 560px;
+  width: 100%;
+  max-height: 90vh;
+  overflow-y: auto;
+  padding: 2rem;
+  position: relative;
+}
+
+.modal-close {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 1.3rem;
+  color: rgba(26,24,21,0.4);
+  line-height: 1;
+  padding: 4px;
+}
+.modal-close:hover { color: var(--ink); }
+
+.modal h2 {
+  font-family: var(--font-display);
+  font-size: 1.5rem;
+  margin-bottom: 6px;
+}
+
+.modal-sub {
+  font-size: 14px;
+  color: rgba(26,24,21,0.55);
+  margin-bottom: 1.5rem;
+}
+
+.form-row { margin-bottom: 1rem; }
+.form-row label {
+  display: block;
+  font-size: 13px;
+  font-weight: 500;
+  margin-bottom: 5px;
+  color: rgba(26,24,21,0.7);
+}
+
+.form-row input,
+.form-row select,
+.form-row textarea {
+  width: 100%;
+  padding: 11px 14px;
+  border: 1.5px solid var(--border-strong);
+  border-radius: var(--r);
+  font-family: var(--font-body);
+  font-size: 14px;
+  color: var(--ink);
+  background: #fff;
+  outline: none;
+  transition: border-color .15s;
+}
+
+.form-row input:focus,
+.form-row select:focus,
+.form-row textarea:focus { border-color: var(--rust); }
+
+.form-row textarea { resize: vertical; min-height: 90px; }
+
+.form-two-col {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.form-hint {
+  font-size: 12px;
+  color: rgba(26,24,21,0.4);
+  margin-top: 4px;
+}
+
+.form-divider {
+  border: none;
+  border-top: 1px solid var(--border);
+  margin: 1.25rem 0;
+}
+
+.referral-note {
+  background: var(--gold-light);
+  border: 1px solid rgba(201,151,58,0.3);
+  border-radius: 6px;
+  padding: 12px 14px;
+  font-size: 13px;
+  color: rgba(26,24,21,0.7);
+  margin-bottom: 1.25rem;
+  line-height: 1.5;
+}
+
+.referral-note strong { color: var(--ink); font-weight: 500; }
+
+.success-msg {
+  display: none;
+  text-align: center;
+  padding: 2rem 0 1rem;
+}
+
+.success-icon {
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background: var(--sage-light);
+  color: var(--sage);
+  font-size: 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 1rem;
+}
+
+.success-msg h3 {
+  font-family: var(--font-display);
+  font-size: 1.3rem;
+  margin-bottom: 8px;
+}
+
+.success-msg p { font-size: 14px; color: rgba(26,24,21,0.55); margin-bottom: 1rem; }
+
+/* ── TOAST ── */
+.toast {
+  position: fixed;
+  bottom: 2rem;
+  left: 50%;
+  transform: translateX(-50%) translateY(100px);
+  background: var(--ink);
+  color: #fff;
+  padding: 12px 24px;
+  border-radius: 30px;
+  font-size: 14px;
+  font-weight: 500;
+  z-index: 2000;
+  transition: transform .3s;
+  white-space: nowrap;
+}
+.toast.show { transform: translateX(-50%) translateY(0); }
+
+/* ── FOOTER ── */
+footer {
+  background: var(--ink);
+  color: rgba(255,255,255,0.5);
+  padding: 2rem;
+  text-align: center;
+  font-size: 13px;
+  border-top: 1px solid rgba(255,255,255,0.08);
+}
+
+footer a { color: var(--gold); text-decoration: none; }
+footer strong { color: rgba(255,255,255,0.8); font-weight: 500; }
+
+/* ── RESPONSIVE ── */
+@media (max-width: 768px) {
+  .main-wrap { grid-template-columns: 1fr; }
+  .sidebar { position: static; display: none; }
+  .vendor-card { grid-template-columns: 56px 1fr; }
+  .vendor-actions { display: none; }
+  .cta-grid { grid-template-columns: 1fr; }
+  .form-two-col { grid-template-columns: 1fr; }
+  .hero-stats { gap: 1.5rem; }
+}
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <a class="nav-brand" href="#"><span>TSI</span> Buyer's Guide</a>
+  <div class="nav-actions">
+    <a class="nav-link" href="#how-it-works">How it works</a>
+    <a class="nav-link" href="#pricing">List your company</a>
+    <button class="btn btn-secondary" onclick="openModal('member-modal')">Sign in</button>
+    <button class="btn btn-primary" onclick="openModal('vendor-modal')">List your company</button>
+  </div>
+</nav>
+
+<!-- REFERRAL BANNER -->
+<div class="referral-banner" id="referral-banner">
+  <p>
+    <strong>You were referred by a TSI member.</strong>
+    List your company today and they'll earn a referral bonus — and so will you.
+    <a href="#" onclick="openModal('vendor-modal');return false;">Get listed free →</a>
+  </p>
+</div>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-eyebrow">The Service Industry — Official Buyer's Guide</div>
+  <h1>Every vendor your restaurant <em>actually</em> needs.</h1>
+  <p class="hero-sub">
+    A crowdsourced, operator-vetted directory of the best suppliers, services, and partners in the restaurant, hospitality, and tourism industry. Built by the industry. For the industry.
+  </p>
+  <div class="hero-actions">
+    <button class="btn btn-primary btn-lg" onclick="document.querySelector('.search-wrap').scrollIntoView({behavior:'smooth'})">
+      Browse vendors
+    </button>
+    <button class="btn btn-secondary btn-lg" onclick="openModal('vendor-modal')">
+      List your company free
+    </button>
+    <button class="btn btn-secondary btn-lg" onclick="openModal('refer-modal')">
+      Refer a vendor — earn cash
+    </button>
+  </div>
+  <div class="hero-stats">
+    <div class="stat-item">
+      <span class="stat-num" id="stat-vendors">0</span>
+      <span class="stat-label">Vendors listed</span>
+    </div>
+    <div class="stat-item">
+      <span class="stat-num">32</span>
+      <span class="stat-label">Categories</span>
+    </div>
+    <div class="stat-item">
+      <span class="stat-num">50</span>
+      <span class="stat-label">Chicago wards</span>
+    </div>
+    <div class="stat-item">
+      <span class="stat-num" id="stat-paid">$0</span>
+      <span class="stat-label">Paid to members</span>
+    </div>
+  </div>
+</section>
+
+<!-- SEARCH -->
+<div class="search-wrap">
+  <div class="search-inner">
+    <div class="search-box">
+      <svg width="16" height="16" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+        <circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/>
+      </svg>
+      <input type="text" id="search-input" placeholder="Search vendors, products, services..." oninput="filterListings()">
+    </div>
+    <select class="filter-select" id="cat-filter" onchange="filterListings()">
+      <option value="">All categories</option>
+      <option>Accounting / Financial</option>
+      <option>Cleaning / Sanitation</option>
+      <option>Equipment / Supplies</option>
+      <option>Food / Beverage</option>
+      <option>HR / Payroll</option>
+      <option>Insurance</option>
+      <option>Legal Services</option>
+      <option>Linen / Uniforms</option>
+      <option>Marketing / Media</option>
+      <option>POS / Technology</option>
+      <option>Real Estate / Leasing</option>
+      <option>Staffing / Recruiting</option>
+      <option>Training / Education</option>
+      <option>Utilities / Energy</option>
+      <option>Waste / Recycling</option>
+    </select>
+    <select class="filter-select" id="sort-filter" onchange="filterListings()">
+      <option value="featured">Featured first</option>
+      <option value="newest">Newest</option>
+      <option value="az">A–Z</option>
+    </select>
+  </div>
+</div>
+
+<!-- FEATURED STRIP -->
+<div class="featured-strip">
+  <div class="featured-strip-inner">
+    <div class="section-eyebrow">Featured sponsors</div>
+    <div class="featured-grid" id="featured-grid"></div>
+  </div>
+</div>
+
+<!-- MAIN CONTENT -->
+<div class="main-wrap">
+  <!-- SIDEBAR -->
+  <aside class="sidebar">
+    <div class="earn-card">
+      <h3>Earn by referring vendors</h3>
+      <p>Share your unique link. Every vendor who signs up earns you real money.</p>
+      <div class="earn-tiers">
+        <div class="earn-tier">
+          <span class="earn-tier-label">Visit via your link</span>
+          <span class="earn-tier-val">Token credit</span>
+        </div>
+        <div class="earn-tier">
+          <span class="earn-tier-label">Free signup</span>
+          <span class="earn-tier-val">$25 cash</span>
+        </div>
+        <div class="earn-tier">
+          <span class="earn-tier-label">Paid listing</span>
+          <span class="earn-tier-val">20% first payment</span>
+        </div>
+        <div class="earn-tier">
+          <span class="earn-tier-label">Ongoing subscription</span>
+          <span class="earn-tier-val">10% monthly</span>
+        </div>
+      </div>
+      <button class="btn btn-gold" style="width:100%;justify-content:center;font-size:13px" onclick="openModal('refer-modal')">
+        Get my referral link
+      </button>
+      <div class="your-link-wrap" id="link-display" style="display:none">
+        <span class="your-link-url" id="link-url-display"></span>
+        <button class="copy-btn" onclick="copyLink()">Copy</button>
+      </div>
+    </div>
+
+    <div class="sidebar-section">
+      <div class="sidebar-title">Categories</div>
+      <ul class="category-list" id="sidebar-cats"></ul>
+    </div>
+
+    <div class="sidebar-section">
+      <div class="sidebar-title">Quick actions</div>
+      <div style="display:flex;flex-direction:column;gap:8px">
+        <button class="btn btn-outline" style="width:100%;justify-content:center;font-size:13px" onclick="openModal('vendor-modal')">
+          + List your company
+        </button>
+        <button class="btn btn-outline" style="width:100%;justify-content:center;font-size:13px" onclick="openModal('refer-modal')">
+          Refer a vendor
+        </button>
+        <button class="btn btn-outline" style="width:100%;justify-content:center;font-size:13px" onclick="openModal('demand-modal')">
+          Demand a vendor join
+        </button>
+      </div>
+    </div>
+  </aside>
+
+  <!-- LISTINGS -->
+  <main>
+    <div class="listings-header">
+      <div class="listings-count" id="listings-count">Showing all vendors</div>
+    </div>
+    <div class="listings-grid" id="listings-grid"></div>
+
+    <div style="text-align:center;padding:2rem 0" id="empty-state" style="display:none">
+      <p style="color:rgba(26,24,21,0.4);font-size:15px">No vendors found. <a href="#" onclick="openModal('refer-modal');return false" style="color:var(--rust)">Refer one →</a></p>
+    </div>
+
+    <div style="text-align:center;padding:2rem 0;border-top:1px solid var(--border);margin-top:1rem">
+      <p style="font-size:14px;color:rgba(26,24,21,0.5);margin-bottom:1rem">Don't see a vendor you trust?</p>
+      <div style="display:flex;gap:10px;justify-content:center;flex-wrap:wrap">
+        <button class="btn btn-outline" onclick="openModal('refer-modal')">Refer a vendor</button>
+        <button class="btn btn-outline" onclick="openModal('demand-modal')">Demand they join</button>
+      </div>
+    </div>
+  </main>
+</div>
+
+<!-- HOW IT WORKS -->
+<section class="how-section" id="how-it-works">
+  <div class="how-inner">
+    <h2>How the referral program works</h2>
+    <p class="how-sub">Refer vendors you trust. Earn when they join. Build your passive income.</p>
+    <div class="steps-grid">
+      <div class="step">
+        <div class="step-num">1</div>
+        <h3>Get your link</h3>
+        <p>Every TSI member gets a unique referral URL that tracks clicks and signups.</p>
+      </div>
+      <div class="step">
+        <div class="step-num">2</div>
+        <h3>Share it</h3>
+        <p>Send it to vendors you work with. Post it. Put it in your Instagram bio.</p>
+      </div>
+      <div class="step">
+        <div class="step-num">3</div>
+        <h3>They list</h3>
+        <p>When a vendor signs up via your link, you immediately earn credit or cash.</p>
+      </div>
+      <div class="step">
+        <div class="step-num">4</div>
+        <h3>Keep earning</h3>
+        <p>When they upgrade to a paid listing, you earn 20% upfront and 10% every month.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA GRID -->
+<div class="cta-grid">
+  <div class="cta-card cta-card-vendor">
+    <h2>You're a vendor. Get in front of every operator in Chicago.</h2>
+    <p>Free basic listing. Paid tiers get featured placement, video, referral tracking, and direct leads.</p>
+    <ul class="cta-perks">
+      <li class="cta-perk">Free basic listing — live in minutes</li>
+      <li class="cta-perk">Self-service — no sales call required</li>
+      <li class="cta-perk">Video, photos, and full company profile</li>
+      <li class="cta-perk">Direct contact from operators</li>
+      <li class="cta-perk">TSI member endorsement badge</li>
+    </ul>
+    <button class="btn btn-gold btn-lg" onclick="openModal('vendor-modal')">List your company free →</button>
+  </div>
+  <div class="cta-card cta-card-member">
+    <h2>You're an operator. Demand your reps join the movement.</h2>
+    <p>Tell your vendors and sales reps to get listed. The more of them that join, the more you earn.</p>
+    <ul class="cta-perks">
+      <li class="cta-perk">Send a referral link to every rep you know</li>
+      <li class="cta-perk">Earn $25 per signup, 20% on upgrades</li>
+      <li class="cta-perk">Build recurring monthly income</li>
+      <li class="cta-perk">Help TSI grow — fund the movement</li>
+      <li class="cta-perk">Your referral earnings = your TSI dues</li>
+    </ul>
+    <button class="btn btn-gold btn-lg" onclick="openModal('refer-modal')">Get my referral link →</button>
+  </div>
+</div>
+
+<!-- PRICING -->
+<div class="tiers-section" id="pricing">
+  <h2>Vendor listing tiers</h2>
+  <p class="tiers-sub">All vendors start free. Upgrade when you're ready.</p>
+  <div class="tiers-grid">
+    <div class="tier-card">
+      <div class="tier-name">Basic</div>
+      <div class="tier-price">Free</div>
+      <div class="tier-desc">Get discovered. No credit card.</div>
+      <ul class="tier-features">
+        <li class="tier-feature">Company name and description</li>
+        <li class="tier-feature">Category listing</li>
+        <li class="tier-feature">Website and contact link</li>
+        <li class="tier-feature">TSI member directory</li>
+      </ul>
+      <button class="btn btn-outline" style="width:100%;justify-content:center" onclick="openModal('vendor-modal')">Get listed free</button>
+    </div>
+    <div class="tier-card popular">
+      <div class="tier-popular-badge">Most popular</div>
+      <div class="tier-name">Professional</div>
+      <div class="tier-price">$99 <span>/ month</span></div>
+      <div class="tier-desc">Stand out. Get leads. Track referrals.</div>
+      <ul class="tier-features">
+        <li class="tier-feature">Everything in Basic</li>
+        <li class="tier-feature">Featured placement in category</li>
+        <li class="tier-feature">Logo, photos, and video embed</li>
+        <li class="tier-feature">Direct lead form</li>
+        <li class="tier-feature">Referral tracking dashboard</li>
+        <li class="tier-feature">TSI Verified badge</li>
+      </ul>
+      <button class="btn btn-primary" style="width:100%;justify-content:center" onclick="openModal('vendor-modal')">Start free trial</button>
+    </div>
+    <div class="tier-card">
+      <div class="tier-name">Founding Partner</div>
+      <div class="tier-price">$299 <span>/ month</span></div>
+      <div class="tier-desc">Maximum visibility. Coalition-level partnership.</div>
+      <ul class="tier-features">
+        <li class="tier-feature">Everything in Professional</li>
+        <li class="tier-feature">Homepage featured placement</li>
+        <li class="tier-feature">Co-branded content opportunities</li>
+        <li class="tier-feature">TSI newsletter inclusion</li>
+        <li class="tier-feature">Ward chapter event access</li>
+        <li class="tier-feature">Founding Partner badge</li>
+      </ul>
+      <button class="btn btn-sage" style="width:100%;justify-content:center" onclick="openModal('vendor-modal')">Become a founding partner</button>
+    </div>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <p>
+    <strong>TSI Buyer's Guide</strong> — The Service Industry &nbsp;|&nbsp;
+    <a href="mailto:theserviceindustryus@gmail.com">theserviceindustryus@gmail.com</a> &nbsp;|&nbsp;
+    Questions? <a href="#" onclick="openModal('vendor-modal');return false">Get in touch</a>
+  </p>
+  <p style="margin-top:8px;font-size:12px">
+    A product of The Service Industry movement. Built by operators, for operators. Chicago, IL.
+  </p>
+</footer>
+
+<!-- ═══════════ MODALS ═══════════ -->
+
+<!-- VENDOR SUBMIT MODAL -->
+<div class="modal-overlay" id="vendor-modal">
+  <div class="modal">
+    <button class="modal-close" onclick="closeModal('vendor-modal')">✕</button>
+    <h2>List your company</h2>
+    <p class="modal-sub">Free to start. Live within 24 hours. No sales call.</p>
+
+    <div id="vendor-form-wrap">
+      <div id="ref-note" class="referral-note" style="display:none">
+        <strong>You were referred!</strong> The TSI member who sent you here will earn a referral bonus when you sign up. Thank them by getting listed today.
+      </div>
+
+      <div class="form-two-col">
+        <div class="form-row">
+          <label>Company name *</label>
+          <input type="text" id="v-name" placeholder="Acme Restaurant Supply">
+        </div>
+        <div class="form-row">
+          <label>Category *</label>
+          <select id="v-cat">
+            <option value="">Select category...</option>
+            <option>Accounting / Financial</option>
+            <option>Cleaning / Sanitation</option>
+            <option>Equipment / Supplies</option>
+            <option>Food / Beverage</option>
+            <option>HR / Payroll</option>
+            <option>Insurance</option>
+            <option>Legal Services</option>
+            <option>Linen / Uniforms</option>
+            <option>Marketing / Media</option>
+            <option>POS / Technology</option>
+            <option>Real Estate / Leasing</option>
+            <option>Staffing / Recruiting</option>
+            <option>Training / Education</option>
+            <option>Utilities / Energy</option>
+            <option>Waste / Recycling</option>
+            <option>Other</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="form-row">
+        <label>Short description *</label>
+        <textarea id="v-desc" placeholder="What do you do? Who do you serve? What makes you different? (2–3 sentences)"></textarea>
+      </div>
+
+      <div class="form-two-col">
+        <div class="form-row">
+          <label>Contact name *</label>
+          <input type="text" id="v-contact" placeholder="Jane Smith">
+        </div>
+        <div class="form-row">
+          <label>Contact email *</label>
+          <input type="email" id="v-email" placeholder="jane@yourcompany.com">
+        </div>
+      </div>
+
+      <div class="form-two-col">
+        <div class="form-row">
+          <label>Phone</label>
+          <input type="tel" id="v-phone" placeholder="312-555-0100">
+        </div>
+        <div class="form-row">
+          <label>Website</label>
+          <input type="url" id="v-website" placeholder="https://yourcompany.com">
+        </div>
+      </div>
+
+      <div class="form-row">
+        <label>Service area</label>
+        <select id="v-area">
+          <option>Chicago & suburbs</option>
+          <option>Illinois statewide</option>
+          <option>Midwest</option>
+          <option>National</option>
+        </select>
+      </div>
+
+      <hr class="form-divider">
+
+      <div class="form-row">
+        <label>Listing tier</label>
+        <select id="v-tier">
+          <option value="free">Basic — Free forever</option>
+          <option value="pro">Professional — $99/mo (start with free 30-day trial)</option>
+          <option value="founding">Founding Partner — $299/mo (contact us first)</option>
+        </select>
+        <p class="form-hint">You can upgrade anytime. No credit card needed for Basic.</p>
+      </div>
+
+      <div class="form-row">
+        <label>How did you hear about us?</label>
+        <input type="text" id="v-referral-source" placeholder="Referred by a TSI member, LinkedIn, Google...">
+        <p class="form-hint">If a TSI member referred you, enter their name so they get credit.</p>
+      </div>
+
+      <button class="btn btn-primary btn-lg" style="width:100%;justify-content:center;margin-top:0.5rem" onclick="submitVendor()">
+        Submit my listing →
+      </button>
+      <p style="font-size:12px;color:rgba(26,24,21,0.4);text-align:center;margin-top:10px">
+        We review all listings within 24 hours. You'll receive a confirmation email.
+      </p>
+    </div>
+
+    <div class="success-msg" id="vendor-success">
+      <div class="success-icon">✓</div>
+      <h3>You're in the queue!</h3>
+      <p>We'll review your listing and have it live within 24 hours. Check your email for confirmation.</p>
+      <p style="font-size:13px;background:var(--gold-light);border-radius:6px;padding:12px;color:var(--ink)">
+        <strong>Want more visibility?</strong> Share the Buyer's Guide with other vendors you know and earn referral bonuses.
+      </p>
+    </div>
+  </div>
+</div>
+
+<!-- REFERRAL / MEMBER MODAL -->
+<div class="modal-overlay" id="refer-modal">
+  <div class="modal">
+    <button class="modal-close" onclick="closeModal('refer-modal')">✕</button>
+    <h2>Get your referral link</h2>
+    <p class="modal-sub">Enter your info. We'll generate your unique link instantly. Start earning.</p>
+
+    <div id="refer-form-wrap">
+      <div class="form-two-col">
+        <div class="form-row">
+          <label>Your name *</label>
+          <input type="text" id="r-name" placeholder="Eric Fine">
+        </div>
+        <div class="form-row">
+          <label>Your email *</label>
+          <input type="email" id="r-email" placeholder="eric@email.com">
+        </div>
+      </div>
+
+      <div class="form-row">
+        <label>Are you a TSI member?</label>
+        <select id="r-member">
+          <option>Not yet — sign me up</option>
+          <option>Yes — existing member</option>
+          <option>I work in a restaurant / bar</option>
+          <option>I'm a restaurant operator / owner</option>
+          <option>I work in hospitality / tourism</option>
+        </select>
+      </div>
+
+      <div class="form-row">
+        <label>Your Chicago ward <span style="font-weight:400;color:rgba(26,24,21,0.4)">(optional)</span></label>
+        <select id="r-ward">
+          <option value="">Select ward...</option>
+          <option>Ward 1</option><option>Ward 2</option><option>Ward 3</option><option>Ward 4</option><option>Ward 5</option>
+          <option>Ward 6</option><option>Ward 7</option><option>Ward 8</option><option>Ward 9</option><option>Ward 10</option>
+          <option>Ward 11</option><option>Ward 12</option><option>Ward 13</option><option>Ward 14</option><option>Ward 15</option>
+          <option>Ward 16</option><option>Ward 17</option><option>Ward 18</option><option>Ward 19</option><option>Ward 20</option>
+          <option>Ward 21</option><option>Ward 22</option><option>Ward 23</option><option>Ward 24</option><option>Ward 25</option>
+          <option>Ward 26</option><option>Ward 27</option><option>Ward 28</option><option>Ward 29</option><option>Ward 30</option>
+          <option>Ward 31</option><option>Ward 32</option><option>Ward 33</option><option>Ward 34</option><option>Ward 35</option>
+          <option>Ward 36</option><option>Ward 37</option><option>Ward 38</option><option>Ward 39</option><option>Ward 40</option>
+          <option>Ward 41</option><option>Ward 42</option><option>Ward 43</option><option>Ward 44</option><option>Ward 45</option>
+          <option>Ward 46</option><option>Ward 47</option><option>Ward 48</option><option>Ward 49</option><option>Ward 50</option>
+          <option>Outside Chicago</option>
+        </select>
+      </div>
+
+      <div class="referral-note">
+        <strong>How you get paid:</strong> When a vendor signs up via your link for free — <strong>$25.</strong> When they upgrade to Professional — <strong>$19.80 (20%).</strong> Every month they stay — <strong>$9.90 (10%).</strong> Paid monthly via Venmo, PayPal, or ACH.
+      </div>
+
+      <button class="btn btn-primary btn-lg" style="width:100%;justify-content:center" onclick="generateLink()">
+        Generate my referral link →
+      </button>
+    </div>
+
+    <div class="success-msg" id="refer-success">
+      <div class="success-icon">🔗</div>
+      <h3>Your referral link is ready.</h3>
+      <p>Share this link with every vendor you know.</p>
+      <div class="your-link-wrap" style="background:var(--cream);margin-bottom:1rem">
+        <span class="your-link-url" id="modal-link-url" style="color:var(--ink)"></span>
+        <button class="copy-btn" onclick="copyModalLink()">Copy</button>
+      </div>
+      <p style="font-size:12px;color:rgba(26,24,21,0.5)">
+        We'll email you a full dashboard link to track your clicks, signups, and earnings.
+      </p>
+    </div>
+  </div>
+</div>
+
+<!-- DEMAND MODAL -->
+<div class="modal-overlay" id="demand-modal">
+  <div class="modal">
+    <button class="modal-close" onclick="closeModal('demand-modal')">✕</button>
+    <h2>Demand a vendor join TSI</h2>
+    <p class="modal-sub">Tell us who you want to see listed. We'll reach out to them — and you'll earn the referral credit when they sign up.</p>
+
+    <div id="demand-form-wrap">
+      <div class="form-row">
+        <label>Vendor / company name *</label>
+        <input type="text" id="d-vendor" placeholder="Name of the company you want to see listed">
+      </div>
+
+      <div class="form-two-col">
+        <div class="form-row">
+          <label>Their website <span style="font-weight:400;color:rgba(26,24,21,0.4)">(if you know it)</span></label>
+          <input type="url" id="d-website" placeholder="https://theircompany.com">
+        </div>
+        <div class="form-row">
+          <label>Their contact <span style="font-weight:400;color:rgba(26,24,21,0.4)">(if you know it)</span></label>
+          <input type="text" id="d-contact" placeholder="Name or email">
+        </div>
+      </div>
+
+      <div class="form-row">
+        <label>Why should they be listed?</label>
+        <textarea id="d-why" placeholder="Why do you recommend them? What do they do well for the industry?"></textarea>
+      </div>
+
+      <hr class="form-divider">
+
+      <div class="form-two-col">
+        <div class="form-row">
+          <label>Your name *</label>
+          <input type="text" id="d-name" placeholder="Your name">
+        </div>
+        <div class="form-row">
+          <label>Your email *</label>
+          <input type="email" id="d-email" placeholder="Your email">
+        </div>
+      </div>
+
+      <div class="referral-note">
+        <strong>You get the referral credit.</strong> When the vendor you nominate signs up, we'll credit you as the referrer — same rates as a direct referral.
+      </div>
+
+      <button class="btn btn-primary btn-lg" style="width:100%;justify-content:center" onclick="submitDemand()">
+        Submit vendor nomination →
+      </button>
+    </div>
+
+    <div class="success-msg" id="demand-success">
+      <div class="success-icon">✓</div>
+      <h3>Nomination received!</h3>
+      <p>We'll reach out to them within a week. When they sign up, you automatically earn the referral bonus.</p>
+    </div>
+  </div>
+</div>
+
+<!-- MEMBER MODAL -->
+<div class="modal-overlay" id="member-modal">
+  <div class="modal">
+    <button class="modal-close" onclick="closeModal('member-modal')">✕</button>
+    <h2>TSI member sign in</h2>
+    <p class="modal-sub">Access your referral dashboard, track earnings, and manage your listings.</p>
+    <div class="form-row">
+      <label>Email address</label>
+      <input type="email" placeholder="your@email.com">
+    </div>
+    <div class="form-row">
+      <label>Password</label>
+      <input type="password" placeholder="••••••••">
+    </div>
+    <button class="btn btn-primary" style="width:100%;justify-content:center;margin-top:0.5rem">Sign in</button>
+    <p style="text-align:center;font-size:13px;color:rgba(26,24,21,0.5);margin-top:1rem">
+      Not a member yet? <a href="#" onclick="closeModal('member-modal');openModal('refer-modal');return false" style="color:var(--rust)">Join free →</a>
+    </p>
+  </div>
+</div>
+
+<!-- TOAST -->
+<div class="toast" id="toast"></div>
+
+<script>
+// ── DATA ──
+const VENDORS = [
+  { id:1, name:'Toast POS', cat:'POS / Technology', desc:'The restaurant platform built for operators. Point of sale, online ordering, payroll, and more — all in one system trusted by 100,000+ restaurants.', area:'National', featured:true, verified:true, website:'https://pos.toasttab.com', logo:'T', rating:4.8, reviews:412 },
+  { id:2, name:'Gusto Payroll', cat:'HR / Payroll', desc:'Payroll, benefits, and HR tools purpose-built for small businesses. Full-service payroll including tipped wage calculations and Illinois tax compliance.', area:'National', featured:true, verified:true, website:'https://gusto.com', logo:'G', rating:4.7, reviews:289 },
+  { id:3, name:'Ecolab', cat:'Cleaning / Sanitation', desc:'Global leader in water, hygiene and energy technologies. Restaurant sanitation, kitchen cleaning, pest control, and food safety solutions.', area:'National', featured:true, verified:true, website:'https://ecolab.com', logo:'E', rating:4.6, reviews:178 },
+  { id:4, name:'Heartland Restaurant', cat:'POS / Technology', desc:'Payment processing and POS solutions built specifically for food service. Transparent pricing, no hidden fees. Strong Chicago presence.', area:'Chicago & suburbs', featured:false, verified:true, website:'https://heartland.us', logo:'H', rating:4.5, reviews:94 },
+  { id:5, name:'CBRE Restaurant Group', cat:'Real Estate / Leasing', desc:'Chicago\'s leading commercial real estate team with deep restaurant and hospitality expertise. Site selection, lease negotiation, and restaurant-specific due diligence.', area:'Chicago & suburbs', featured:false, verified:false, website:'https://cbre.com', logo:'C', rating:4.4, reviews:61 },
+  { id:6, name:'Illinois Insurance Specialists', cat:'Insurance', desc:'Restaurant-specific insurance including general liability, liquor liability, workers\' comp, and business interruption. Group rates for TSI members.', area:'Illinois statewide', featured:false, verified:true, website:'#', logo:'I', rating:4.7, reviews:43 },
+  { id:7, name:'Sysco Chicago', cat:'Food / Beverage', desc:'Foodservice distribution for restaurants, healthcare, and hospitality. Chicago metro delivery. Broad product selection with local produce partnerships.', area:'Chicago & suburbs', featured:false, verified:false, website:'https://sysco.com', logo:'S', rating:4.3, reviews:201 },
+  { id:8, name:'TouchBistro', cat:'POS / Technology', desc:'iPad-based POS designed for full-service restaurants. Front-of-house, back-of-house, and reporting in one system. No long-term contracts.', area:'National', featured:false, verified:false, website:'https://touchbistro.com', logo:'TB', rating:4.5, reviews:156 },
+  { id:9, name:'Cintas Restaurant Services', cat:'Linen / Uniforms', desc:'Uniforms, linens, floor mats, and facility services for restaurants and hospitality. Weekly service routes across the Chicago metro.', area:'Chicago & suburbs', featured:false, verified:false, website:'https://cintas.com', logo:'CI', rating:4.2, reviews:88 },
+  { id:10, name:'Chicago Restaurant Lawyers', cat:'Legal Services', desc:'Restaurant and hospitality law: lease negotiation, liquor license applications, employment law, ADA compliance, and regulatory matters. Chicago-based.', area:'Chicago & suburbs', featured:false, verified:true, website:'#', logo:'CL', rating:4.9, reviews:37 },
+];
+
+const CATS = [
+  { name:'All', count: VENDORS.length },
+  { name:'POS / Technology', count:3 },
+  { name:'HR / Payroll', count:1 },
+  { name:'Cleaning / Sanitation', count:1 },
+  { name:'Real Estate / Leasing', count:1 },
+  { name:'Insurance', count:1 },
+  { name:'Food / Beverage', count:1 },
+  { name:'Linen / Uniforms', count:1 },
+  { name:'Legal Services', count:1 },
+];
+
+let activeCategory = 'All';
+let memberName = '';
+let memberHandle = '';
+
+// ── INIT ──
+window.addEventListener('DOMContentLoaded', () => {
+  renderFeatured();
+  renderSidebarCats();
+  renderListings(VENDORS);
+  animateStat('stat-vendors', 0, VENDORS.length, 1200);
+  checkReferralParam();
+});
+
+function checkReferralParam() {
+  const params = new URLSearchParams(window.location.search);
+  const ref = params.get('ref');
+  if (ref) {
+    document.getElementById('referral-banner').style.display = 'block';
+    document.getElementById('ref-note').style.display = 'block';
+  } else {
+    document.getElementById('referral-banner').style.display = 'none';
+  }
+}
+
+function animateStat(id, start, end, duration) {
+  const el = document.getElementById(id);
+  if (!el) return;
+  const step = (end - start) / (duration / 16);
+  let current = start;
+  const timer = setInterval(() => {
+    current = Math.min(current + step, end);
+    el.textContent = Math.floor(current);
+    if (current >= end) clearInterval(timer);
+  }, 16);
+}
+
+// ── RENDER ──
+function renderFeatured() {
+  const featured = VENDORS.filter(v => v.featured);
+  document.getElementById('featured-grid').innerHTML = featured.map(v => `
+    <div class="featured-tile" onclick="window.open('${v.website}','_blank')">
+      <div class="featured-tile-logo">${v.logo}</div>
+      <div class="featured-tile-name">${v.name}</div>
+      <div class="featured-tile-cat">${v.cat}</div>
+    </div>
+  `).join('');
+}
+
+function renderSidebarCats() {
+  document.getElementById('sidebar-cats').innerHTML = CATS.map(c => `
+    <li class="category-item${c.name === activeCategory ? ' active' : ''}" onclick="filterByCategory('${c.name}')">
+      ${c.name} <span class="cat-count">${c.count}</span>
+    </li>
+  `).join('');
+}
+
+function renderListings(vendors) {
+  const el = document.getElementById('listings-grid');
+  const empty = document.getElementById('empty-state');
+  document.getElementById('listings-count').textContent =
+    `Showing ${vendors.length} vendor${vendors.length !== 1 ? 's' : ''}`;
+
+  if (!vendors.length) {
+    el.innerHTML = '';
+    empty.style.display = 'block';
+    return;
+  }
+  empty.style.display = 'none';
+
+  el.innerHTML = vendors.map(v => `
+    <div class="vendor-card${v.featured ? ' featured' : ''}">
+      <div class="vendor-logo">${v.logo}</div>
+      <div class="vendor-body">
+        <div class="vendor-badges">
+          ${v.featured ? '<span class="badge badge-featured">Featured</span>' : ''}
+          <span class="badge badge-cat">${v.cat}</span>
+          ${v.verified ? '<span class="badge badge-verified">✓ Verified</span>' : ''}
+        </div>
+        <div class="vendor-name">${v.name}</div>
+        <div class="vendor-desc">${v.desc}</div>
+        <div class="vendor-meta">
+          <span class="vendor-meta-item">★ ${v.rating} (${v.reviews} reviews)</span>
+          <span class="vendor-meta-item">📍 ${v.area}</span>
+        </div>
+      </div>
+      <div class="vendor-actions">
+        <a class="btn btn-outline" href="${v.website}" target="_blank" style="font-size:13px;padding:8px 14px">Visit site</a>
+        <button class="refer-link-btn" onclick="copyVendorReferral(${v.id},'${v.name}')">
+          Copy referral link
+        </button>
+      </div>
+    </div>
+  `).join('');
+}
+
+// ── FILTERING ──
+function filterByCategory(cat) {
+  activeCategory = cat;
+  renderSidebarCats();
+  filterListings();
+}
+
+function filterListings() {
+  const q = document.getElementById('search-input').value.toLowerCase();
+  const cat = document.getElementById('cat-filter').value || activeCategory;
+  const sort = document.getElementById('sort-filter').value;
+
+  let results = VENDORS.filter(v => {
+    const matchQ = !q || v.name.toLowerCase().includes(q) || v.desc.toLowerCase().includes(q) || v.cat.toLowerCase().includes(q);
+    const matchCat = !cat || cat === 'All' || v.cat === cat;
+    return matchQ && matchCat;
+  });
+
+  if (sort === 'az') results.sort((a, b) => a.name.localeCompare(b.name));
+  else if (sort === 'newest') results.reverse();
+  else results.sort((a, b) => (b.featured ? 1 : 0) - (a.featured ? 1 : 0));
+
+  renderListings(results);
+}
+
+// ── MODALS ──
+function openModal(id) {
+  document.getElementById(id).classList.add('open');
+  document.body.style.overflow = 'hidden';
+}
+
+function closeModal(id) {
+  document.getElementById(id).classList.remove('open');
+  document.body.style.overflow = '';
+}
+
+document.querySelectorAll('.modal-overlay').forEach(m => {
+  m.addEventListener('click', e => {
+    if (e.target === m) closeModal(m.id);
+  });
+});
+
+// ── FORMS ──
+function submitVendor() {
+  const name = document.getElementById('v-name').value.trim();
+  const cat = document.getElementById('v-cat').value;
+  const email = document.getElementById('v-email').value.trim();
+  if (!name || !cat || !email) { showToast('Please fill in the required fields.'); return; }
+  document.getElementById('vendor-form-wrap').style.display = 'none';
+  document.getElementById('vendor-success').style.display = 'block';
+  // In production: POST to backend / Google Sheets / Zapier webhook
+}
+
+function generateLink() {
+  const name = document.getElementById('r-name').value.trim();
+  const email = document.getElementById('r-email').value.trim();
+  if (!name || !email) { showToast('Please enter your name and email.'); return; }
+
+  memberName = name;
+  memberHandle = name.toLowerCase().replace(/[^a-z0-9]/g,'').slice(0,12) + Math.floor(Math.random()*1000);
+  const link = `${window.location.origin}${window.location.pathname}?ref=${memberHandle}`;
+
+  document.getElementById('modal-link-url').textContent = link;
+  document.getElementById('link-url-display').textContent = link;
+  document.getElementById('link-display').style.display = 'flex';
+
+  document.getElementById('refer-form-wrap').style.display = 'none';
+  document.getElementById('refer-success').style.display = 'block';
+  // In production: POST to backend to store member + generate tracked link
+}
+
+function submitDemand() {
+  const vendor = document.getElementById('d-vendor').value.trim();
+  const name = document.getElementById('d-name').value.trim();
+  const email = document.getElementById('d-email').value.trim();
+  if (!vendor || !name || !email) { showToast('Please fill in the required fields.'); return; }
+  document.getElementById('demand-form-wrap').style.display = 'none';
+  document.getElementById('demand-success').style.display = 'block';
+}
+
+// ── REFERRAL LINKS ──
+function copyVendorReferral(id, name) {
+  const handle = memberHandle || 'tsi';
+  const link = `${window.location.origin}${window.location.pathname}?ref=${handle}&v=${id}`;
+  navigator.clipboard.writeText(link).then(() => {
+    showToast(`Referral link for ${name} copied!`);
+  });
+}
+
+function copyLink() {
+  const url = document.getElementById('link-url-display').textContent;
+  navigator.clipboard.writeText(url).then(() => showToast('Link copied!'));
+}
+
+function copyModalLink() {
+  const url = document.getElementById('modal-link-url').textContent;
+  navigator.clipboard.writeText(url).then(() => showToast('Link copied!'));
+}
+
+// ── TOAST ──
+function showToast(msg) {
+  const t = document.getElementById('toast');
+  t.textContent = msg;
+  t.classList.add('show');
+  setTimeout(() => t.classList.remove('show'), 2800);
+}
+</script>
+</body>
+</html>
